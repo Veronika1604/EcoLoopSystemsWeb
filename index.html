@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoLoop SaaS</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<!-- libs -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<div id="particles-js"></div>
+
+<!-- APP -->
+<div class="app">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <button class="toggle-menu" onclick="toggleSidebar()">☰</button>
+    <div class="logo">
+    <img src="images/logo.png" alt="EcoLoop Logo" class="logo-img">
+    <span>EcoLoop</span>
+</div>
+
+    <button onclick="openTab('about')">About Us</button>
+    <button onclick="openTab('profile')">Company Profile</button>
+    <button onclick="openTab('mission')">Mission</button>
+    <button onclick="openTab('products')">Products</button>
+    <button onclick="openTab('business')">Business Model</button>
+    <button onclick="openTab('roadmap')">Roadmap</button>
+    <button onclick="openTab('org')">Organisation</button>
+    <button onclick="openTab('impact')">Impact</button>
+    <button onclick="openTab('contact')">Contact</button>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+<!-- ABOUT -->
+<section id="about" class="tab active">
+    <h1>EcoLoop Systems</h1>
+
+    <img src="images/logo.png" class="section-img">
+
+    <div class="card">
+        <h3>“Smart Solutions. Green Future.”</h3>
+        <p>SaaS Green Platform for AI + IoT waste intelligence.</p>
+    </div>
+
+    <div class="card">
+        <h3>🏢 Company Overview</h3>
+        <p>
+            EcoLoop Systems is a next-generation green technology SaaS company focused on transforming waste management
+            into a data-driven, intelligent and engaging ecosystem using Artificial Intelligence, IoT sensors and cloud analytics.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>📌 Who We Are</h3>
+        <p>
+            We are a multidisciplinary startup combining software engineering, machine learning, environmental science
+            and product design to create scalable solutions for cities, businesses and consumers.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>🏢 Company Facts</h3>
+        <ul>
+            <li>Founded: 2026</li>
+            <li>Headquarters: Cologne, Germany</li>
+            <li>Industry: AI / IoT / SaaS / Green Technology</li>
+            <li>Team Size: 4–10 employees (startup phase)</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>📖 Company History</h3>
+        <p>
+            EcoLoop Systems was founded to solve a global challenge: inefficient waste sorting and low recycling motivation.
+            The idea started from research in AI-based classification systems and behavioral psychology applied to sustainability.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>🎯 What We Build</h3>
+        <ul>
+            <li>SmartBin AI – intelligent IoT waste sorting system</li>
+            <li>EcoAvatar SaaS – gamified sustainability platform</li>
+            <li>Analytics dashboards for CO₂ and recycling optimization</li>
+            <li>Enterprise SaaS tools for cities and corporations</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>💡 Why We Exist</h3>
+        <p>
+            We believe sustainability should not be invisible or boring. EcoLoop makes environmental impact measurable,
+            interactive and rewarding through technology and real-time feedback systems.
+        </p>
+    </div>
+</section>
+
+<!-- PROFILE -->
+<section id="profile" class="tab">
+<h1>Company Profile</h1>
+
+<img src="images/profile.png" class="section-img">
+
+<div class="card">
+<p><b>EcoLoop Systems</b> is a green technology SaaS company.</p>
+
+<ul>
+<li>Founded: 2026</li>
+<li>HQ: Cologne, Germany</li>
+<li>Industry: AI / IoT / SaaS / Waste Management</li>
+<li>Employees: 4–10</li>
+</ul>
+
+<p><b>Contact:</b> info@ecoloopsystems.com</p>
+</div>
+
+<div class="card">
+<h3>Company History</h3>
+<p>
+EcoLoop Systems started as a research initiative in 2026 focused on AI-driven sustainability behavior modeling.
+</p>
+</div>
+
+<div class="card">
+<h3>Core Technologies</h3>
+<ul>
+<li>Artificial Intelligence (Computer Vision)</li>
+<li>IoT Sensor Networks</li>
+<li>Cloud Data Analytics</li>
+<li>Gamification Systems</li>
+</ul>
+</div>
+</section>
+
+<!-- MISSION -->
+<section id="mission" class="tab">
+    <h1>Mission & Vision</h1>
+
+    <div class="card">
+        <h3>🎯 Mission</h3>
+        <p>
+            Our mission is to make sustainability visible, measurable, and actionable by connecting real-world waste behavior
+            with intelligent AI systems and IoT-based infrastructure.
+        </p>
+
+        <p>
+            We aim to transform how individuals, companies, and cities understand environmental impact by turning everyday actions
+            into real-time data, insights, and meaningful feedback.
+        </p>
+
+        <p>
+            Through SmartBin AI and EcoAvatar SaaS, we empower users to actively improve recycling behavior and reduce environmental waste.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>🌍 Vision</h3>
+        <p>
+            Our vision is a world where sustainability is not hidden or abstract, but fully integrated into daily life through smart technology.
+        </p>
+
+        <p>
+            We envision cities where every waste action is tracked, analyzed, and optimized — creating a fully circular economy powered by data.
+        </p>
+
+        <p>
+            EcoLoop Systems aims to become a global standard for AI-driven sustainability infrastructure used by governments,
+            enterprises, and smart cities.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>💡 Long-term Goal</h3>
+        <p>
+            To build the leading AI + IoT sustainability SaaS platform that connects human behavior with environmental intelligence at scale.
+        </p>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="tab">
+<h1>Products</h1>
+
+<div class="grid">
+<div class="glass">
+<h3>SmartBin AI</h3>
+<p>AI waste recognition system (camera + sensors)</p>
+
+<img src="images/smartbin.png" class="card-img"> 
+
+</div>
+
+<div class="glass">
+<h3>EcoAvatar SaaS</h3>
+<p>Gamified sustainability dashboard</p>
+
+<img src="images/ecoavatar.png" class="card-img">
+
+</div>
+</div>
+
+<div class="card">
+<h3>Enterprise SaaS Layer</h3>
+<p>
+EcoLoop provides B2B dashboards for cities and enterprises:
+</p>
+
+<ul>
+<li>ESG reporting system</li>
+<li>Waste analytics dashboard</li>
+<li>AI prediction models</li>
+<li>Real-time recycling optimization</li>
+</ul>
+</div>
+</section>
+
+<!-- BUSINESS -->
+<section id="business" class="tab">
+<h1>Business Model</h1>
+
+<div class="card">
+<ul>
+<li>Hardware SmartBin sales</li>
+<li>SaaS subscriptions</li>
+<li>Enterprise ESG dashboards</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>💰 Revenue Streams</h3>
+
+<ul>
+<li>SmartBin AI hardware (purchase & leasing model)</li>
+<li>EcoAvatar SaaS (freemium → premium subscriptions)</li>
+<li>Enterprise SaaS (B2B dashboards for cities & corporations)</li>
+<li>Data analytics & sustainability reporting services</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📊 Value Proposition</h3>
+
+<ul>
+<li>Improves recycling accuracy and reduces human error</li>
+<li>Automates sustainability tracking and reporting</li>
+<li>Provides real-time environmental data insights</li>
+<li>Supports ESG compliance for enterprises</li>
+<li>Motivates users through gamification and feedback</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🧠 SaaS Model</h3>
+
+<p>
+EcoLoop operates as a hybrid SaaS + Hardware platform:
+</p>
+
+<ul>
+<li>Recurring subscription revenue (monthly / yearly)</li>
+<li>Cloud-based analytics dashboards</li>
+<li>Scalable infrastructure for cities and enterprises</li>
+<li>Continuous AI model improvement via collected data</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🌍 Target Customers</h3>
+
+<ul>
+<li>🏢 Corporations (ESG & sustainability tracking)</li>
+<li>🏙 Smart Cities (waste optimization systems)</li>
+<li>🎓 Universities & campuses</li>
+<li>🏠 Consumers via EcoAvatar App</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📈 Growth Strategy</h3>
+
+<ul>
+<li>Pilot programs in universities and offices</li>
+<li>Partnerships with city governments</li>
+<li>Expansion via SaaS subscriptions</li>
+<li>Scaling through data-driven optimization</li>
+</ul>
+</div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap" class="tab">
+<h1>Roadmap</h1>
+
+<div class="card">
+<p>2026 → Research</p>
+<p>2027 → MVP development</p>
+<p>2028 → Pilot testing</p>
+<p>2029 → Launch</p>
+<p>2030+ → Global scaling</p>
+</div>
+
+<div class="card">
+<h3>Product Evolution Strategy</h3>
+
+<p><b>Phase 1:</b> MVP SmartBin prototype</p>
+<p><b>Phase 2:</b> SaaS dashboard + EcoAvatar app</p>
+<p><b>Phase 3:</b> Enterprise integrations</p>
+<p><b>Phase 4:</b> AI predictive waste systems</p>
+</div>
+</section>
+
+<!-- ORGANISATION -->
+<section id="org" class="tab">
+    <h1>Company Organisation</h1>
+
+    <img src="images/org-chart.png" class="section-img org-img">
+
+    <!-- SIMPLE OVERVIEW ORGANIGRAM (KEEP IT SIMPLE + GREEN) -->
+    <div class="card">
+        <h3>🧩 High-Level Structure</h3>
+
+        <div class="org-simple">
+            CEO
+            <div class="line">↓</div>
+            CTO / CMO / COO / CFO / HR
+        </div>
+    </div>
+
+    <!-- DETAILED STRUCTURE -->
+    <div class="card">
+        <h3>🏢 Executive Leadership</h3>
+        <p><b>CEO (Chief Executive Officer)</b> – overall strategy and company vision.</p>
+
+        <div class="glass">
+            <b>Leadership Flow</b><br><br>
+            CEO<br>
+            ├── CTO → Technology & AI Systems<br>
+            ├── CMO → Marketing & Growth<br>
+            ├── COO → Operations & Deployment<br>
+            ├── CFO → Finance & Investments<br>
+            └── HR → People & Culture
+        </div>
+    </div>
+
+    <div class="grid">
+
+        <div class="glass">
+            <h3>🧠 CTO Department</h3>
+            <ul>
+                <li>AI Engineers (Machine Learning models)</li>
+                <li>IoT Developers (SmartBin systems)</li>
+                <li>Backend Engineers (Cloud & APIs)</li>
+                <li>Frontend Developers (SaaS dashboard UI)</li>
+            </ul>
+        </div>
+
+        <div class="glass">
+            <h3>📢 CMO Department</h3>
+            <ul>
+                <li>Marketing Specialists</li>
+                <li>Brand Identity Team</li>
+                <li>Growth & User Acquisition</li>
+                <li>Social Media Strategy</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="glass">
+            <h3>⚙️ COO Department</h3>
+            <ul>
+                <li>Operations Management</li>
+                <li>City & Enterprise Deployments</li>
+                <li>SmartBin logistics</li>
+                <li>Customer Success</li>
+            </ul>
+        </div>
+
+        <div class="glass">
+            <h3>💰 CFO Department</h3>
+            <ul>
+                <li>Financial Planning</li>
+                <li>Revenue Strategy (SaaS + Hardware)</li>
+                <li>Investment Management</li>
+                <li>Cost Optimization</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="card">
+        <h3>👥 HR Department</h3>
+        <ul>
+            <li>Recruitment & Hiring</li>
+            <li>Team Development</li>
+            <li>Company Culture</li>
+            <li>Onboarding Systems</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>🌍 Company Philosophy</h3>
+        <p>
+            EcoLoop Systems is structured like a modern SaaS startup:
+            scalable, agile, AI-driven, and focused on sustainability innovation.
+        </p>
+    </div>
+
+    <!-- INTERACTIVE ORG MAP -->
+<div class="card">
+    <h3>🧠 Interactive Org Explorer</h3>
+
+    <div class="org-grid">
+
+        <div class="org-node" onclick="showRole('CEO')">CEO</div>
+
+        <div class="org-line">│</div>
+
+        <div class="org-row">
+            <div class="org-node" onclick="showRole('CTO')">CTO</div>
+            <div class="org-node" onclick="showRole('CMO')">CMO</div>
+            <div class="org-node" onclick="showRole('COO')">COO</div>
+            <div class="org-node" onclick="showRole('CFO')">CFO</div>
+            <div class="org-node" onclick="showRole('HR')">HR</div>
+        </div>
+    </div>
+</div>
+
+<!-- POPUP -->
+<div id="rolePopup" class="popup hidden"></div>
+
+</section>
+
+<!-- IMPACT -->
+<section id="impact" class="tab">
+<h1>Impact Dashboard</h1>
+
+<div class="stats">
+<div>♻️ +40% Recycling</div>
+<div>🚮 -30% Waste</div>
+<div>🌍 CO₂ Tracking</div>
+</div>
+
+<div class="chart-box">
+<canvas id="chart"></canvas>
+</div>
+
+<div class="card">
+<h3>Environmental Impact Engine</h3>
+
+<ul>
+<li>♻️ Smart waste classification increases recycling efficiency</li>
+<li>🌍 CO₂ footprint tracking in real-time</li>
+<li>📉 Reduction of landfill dependency</li>
+<li>🧠 Behavioral change via gamification</li>
+</ul>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="tab">
+    <h1>Contact Us</h1>
+
+    <div class="card">
+        <h3>📩 Get in Touch</h3>
+        <p>If you want to collaborate with EcoLoop Systems or request a demo of our SaaS platform, contact us anytime.</p>
+    </div>
+
+    <div class="card">
+        <h3>🏢 Company Details</h3>
+        <p><b>EcoLoop Systems</b></p>
+        <p>Founded: 2026</p>
+        <p>Location: Cologne, Germany</p>
+        <p>Industry: AI / IoT / SaaS / Green Technology</p>
+    </div>
+
+    <div class="card">
+        <h3>✉️ Contact Information</h3>
+        <p>Email: info@ecoloopsystems.com</p>
+        <p>Website: www.ecoloop-systems.com</p>
+    </div>
+
+    <div class="card">
+        <h3>🤝 Business Inquiries</h3>
+        <p>For partnerships, enterprise SaaS solutions or SmartBin AI deployment in cities, please reach out via email.</p>
+    </div>
+</section>
+
+</main>
+
+<!-- AI CHAT -->
+<div id="chat" class="chat-widget">
+
+    <div id="chat-header" class="chat-header">
+        <span>Eco AI (SaaS Brain)</span>
+
+        <div class="chat-controls">
+            <button onclick="toggleChat()">—</button>
+        </div>
+    </div>
+
+    <div id="chat-body"></div>
+    <input id="chat-input" placeholder="Ask EcoLoop AI..." />
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

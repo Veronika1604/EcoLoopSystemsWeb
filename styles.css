@@ -1,0 +1,423 @@
+body {
+margin:0;
+font-family: Inter, Arial;
+background:#0b1220;
+color:white;
+overflow:hidden;
+}
+
+/* BACKGROUND */
+#particles-js {
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* APP */
+.app {
+display:flex;
+height:100vh;
+}
+
+/* SIDEBAR (Notion style) */
+.sidebar {
+width:240px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(20px);
+padding:20px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.sidebar button {
+background:none;
+border:none;
+color:white;
+padding:10px;
+text-align:left;
+cursor:pointer;
+border-radius:8px;
+}
+
+.sidebar button:hover {
+background:#22c55e;
+}
+
+/* MAIN */
+.main {
+flex:1;
+padding:30px;
+overflow:auto;
+}
+
+/* TABS */
+.tab {display:none;}
+.tab.active {display:block;}
+
+/* CARD (Stripe UI style) */
+.card, .glass {
+background:rgba(255,255,255,0.06);
+border:1px solid rgba(255,255,255,0.1);
+padding:20px;
+border-radius:14px;
+margin-top:15px;
+}
+
+/* GRID */
+.grid {
+display:flex;
+gap:20px;
+}
+
+/* STATS */
+.stats {
+display:flex;
+gap:15px;
+margin-top:20px;
+}
+
+.stats div {
+background:rgba(34,197,94,0.2);
+padding:15px;
+border-radius:10px;
+}
+
+/* CHAT */
+#chat {
+position:fixed;
+right:20px;
+bottom:20px;
+width:300px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(20px);
+border-radius:12px;
+overflow:hidden;
+}
+
+#chat-header {
+background:#22c55e;
+padding:10px;
+font-weight:bold;
+}
+
+#chat-body {
+height:180px;
+overflow:auto;
+padding:10px;
+font-size:13px;
+}
+
+#chat-input {
+width:100%;
+padding:10px;
+border:none;
+outline:none;
+}
+
+.org {
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+margin-top:20px;
+}
+
+.node {
+background:rgba(34,197,94,0.15);
+border:1px solid rgba(34,197,94,0.3);
+padding:15px;
+border-radius:12px;
+min-width:120px;
+text-align:center;
+}
+
+/* CONTACT ENHANCEMENT */
+#contact .card {
+    border-left: 3px solid #22c55e;
+}
+
+#contact h1 {
+    margin-bottom: 10px;
+}
+
+/* ORGANIGRAM ENHANCEMENT */
+#org .glass {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#org .glass:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(34,197,94,0.2);
+}
+
+#org ul {
+    padding-left: 18px;
+}
+
+#org li {
+    margin-bottom: 6px;
+}
+
+/* SIMPLE ORGANIGRAM STYLE */
+.org-simple {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #22c55e;
+    padding: 20px;
+}
+
+.org-simple .line {
+    font-size: 22px;
+    color: #22c55e;
+}
+
+/* GREEN ORGANIGRAM ACCENT */
+#org .glass {
+    border-left: 3px solid #22c55e;
+    transition: 0.2s ease;
+}
+
+#org .glass:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(34,197,94,0.25);
+}
+
+#org h3 {
+    color: #22c55e;
+}
+
+/* ORG VISUAL GRID */
+.org-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.org-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.org-node {
+    background: rgba(34,197,94,0.15);
+    border: 1px solid #22c55e;
+    color: #22c55e;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: bold;
+}
+
+.org-node:hover {
+    background: #22c55e;
+    color: black;
+    transform: scale(1.05);
+}
+
+.org-line {
+    color: #22c55e;
+    font-size: 20px;
+}
+
+/* POPUP */
+.popup {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 260px;
+    background: rgba(0,0,0,0.85);
+    border: 1px solid #22c55e;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    z-index: 9999;
+}
+
+.hidden {
+    display: none;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logo-img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.section-img {
+    width: 100%;
+    border-radius: 12px;
+    margin: 15px 0;
+    opacity: 0.9;
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+
+    height: 220px;
+
+    object-fit: cover;
+}
+
+/* =========================
+   📱 MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .app {
+        flex-direction: column;
+    }
+
+    /* SIDEBAR превращаем в верхнее меню */
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
+        gap: 5px;
+    }
+
+    .sidebar button {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .main {
+        padding: 15px;
+    }
+
+    /* Гриды → колонка */
+    .grid {
+        flex-direction: column;
+    }
+
+    .stats {
+        flex-direction: column;
+    }
+
+    /* чат снизу делаем меньше */
+    #chat {
+        width: 95%;
+        right: 2.5%;
+        bottom: 10px;
+    }
+
+    /* картинки адаптив */
+    .card-img {
+        height: 180px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+}
+
+/* =========================
+   💬 CHAT WIDGET (SaaS STYLE)
+========================= */
+
+.chat-widget {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 300px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    border-radius: 12px;
+    overflow: hidden;
+    z-index: 9999;
+    cursor: move; /* важно для drag */
+}
+
+/* HEADER */
+.chat-header {
+    background: #22c55e;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: move;
+    user-select: none;
+}
+
+.chat-controls button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* MINIMIZED STATE */
+.chat-widget.minimized #chat-body,
+.chat-widget.minimized #chat-input {
+    display: none;
+    height: 0;
+}
+
+/* toggle button */
+.toggle-menu {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+/* collapsed sidebar */
+.sidebar {
+    transition: 0.3s ease;
+}
+
+/* hidden state */
+.sidebar.collapsed {
+    width: 70px;
+}
+
+/* hide text when collapsed */
+.sidebar.collapsed button:not(.toggle-menu),
+.sidebar.collapsed .logo span {
+    display: none;
+}
+
+/* center logo when collapsed */
+.sidebar.collapsed .logo {
+    justify-content: center;
+}
+
+/* ORGANIGRAM IMAGE */
+.org-img {
+    margin-bottom: 20px;
+    border: 1px solid rgba(34,197,94,0.3);
+    box-shadow: 0 0 20px rgba(34,197,94,0.2);
+    transition: 0.3s;
+}
+
+.org-img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 30px rgba(34,197,94,0.4);
+}
